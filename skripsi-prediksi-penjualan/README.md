@@ -31,8 +31,8 @@ Repositori manajemen proyek skripsi: prediksi penjualan harian (horizon 7 hari) 
 
 ## Tautan Dokumen
 
-- Proposal / naskah skripsi: (isi URL)
-- Folder Google Drive data: (isi URL)
+- Proposal / naskah skripsi:[ ](https://docs.google.com/document/d/1u2UC3kInnYeIFABBLra8046LLbIA-yZ0/edit?usp=drive_link&ouid=108207368653618715542&rtpof=true&sd=true)
+- Folder Google Drive data: [(isi URL)](https://drive.google.com/file/d/1EOjVOYB0kiqpw94sy7dkR0jnXmkiUkzL/view?usp=drive_link)
 - Notebook Google Colab: (isi URL)
 - Jadwal bimbingan: (isi URL)
 
