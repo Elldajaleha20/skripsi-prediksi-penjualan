@@ -42,5 +42,5 @@ Data omset adalah omset bersih. Tanggal 19 Maret 2026 adalah Hari Raya Nyepi (li
 
 ## Pembimbing dan Penulis
 
-- Penulis: (isi nama dan NIM)
+- Penulis: IMELDA JALEHA MEO :2301010603
 - Dosen pembimbing: (isi nama)
