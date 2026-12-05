@@ -27,7 +27,7 @@ Repositori manajemen proyek skripsi: prediksi penjualan harian (horizon 7 hari) 
 | 2 | `02_preprocessing.ipynb` | Pembersihan, kalender lengkap, fitur lag/kalender/promosi |
 | 3 | `03_model_xgboost.ipynb` | Pelatihan dan tuning XGBoost |
 | 4 | `04_pembanding_sarimax.ipynb` | Model pembanding dan baseline naive |
-| 5 | `05_evaluasi.ipynb` | MAE, RMSE, MAPE, plot prediksi vs aktual |
+| 5 | `05_evaluasi.ipynb` | MAE, RMSE, WAPE, MAPE, SHAP, plot prediksi vs aktual |
 
 ## Tautan Dokumen
 
