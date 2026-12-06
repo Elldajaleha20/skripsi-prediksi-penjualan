@@ -54,7 +54,7 @@ File hasil: `Process/hasil_evaluasi_akhir.csv`, `Process/plot_prediksi_vs_aktual
 ## Tautan Dokumen
 
 - Proposal / naskah skripsi:(https://docs.google.com/document/d/1u2UC3kInnYeIFABBLra8046LLbIA-yZ0/edit?usp=drive_link&ouid=108207368653618715542&rtpof=true&sd=true
-- Folder Google Drive data:(https://drive.google.com/file/d/1EOjVOYB0kiqpw94sy7dkR0jnXmkiUkzL/view?usp=drive_link)
+- Folder Google Drive data:(https://drive.google.com/drive/folders/1iSLNoD5180mJfY0TvH11byrfqdP22vq6?usp=sharing)
 - Notebook Google Colab: (isi URL)
 - Jadwal bimbingan: (isi URL)
 
