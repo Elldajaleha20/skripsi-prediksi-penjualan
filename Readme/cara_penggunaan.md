@@ -30,7 +30,7 @@ Memprediksi omset bersih harian restoran untuk 7 hari ke depan memakai XGBoost d
 ## Tautan Dokumen
 
 - Naskah proposal: [Buka dokumen](https://docs.google.com/document/d/1u2UC3kInnYeIFABBLra8046LLbIA-yZ0/edit?usp=sharing)
-- Folder Google Drive: [Buka folder]([LINK_FOLDER_DRIVE](https://drive.google.com/drive/folders/1iSLNoD5180mJfY0TvH11byrfqdP22vq6?usp=sharing))
+- Folder Google Drive: [Buka folder](https://drive.google.com/drive/folders/1iSLNoD5180mJfY0TvH11byrfqdP22vq6?usp=sharing)
 - Notebook: [Buka folder Notebook di GitHub](https://github.com/Elldajaleha20/skripsi-prediksi-penjualan/tree/main/Notebook)
 - Jadwal bimbingan: (isi URL)
 
