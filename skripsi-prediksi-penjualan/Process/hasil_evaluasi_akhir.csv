@@ -1,6 +1,0 @@
-Model,MAE (jt),RMSE (jt),WAPE (%),MAPE (%)
-SARIMAX,1.216,1.529,13.82,14.88
-XGBoost dengan promosi,1.231,1.554,14.0,15.23
-Rata 4 minggu,1.259,1.515,14.31,15.4
-XGBoost tanpa promosi,1.271,1.585,14.45,15.87
-Naive lag7,1.394,1.723,15.85,16.66
