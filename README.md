@@ -55,8 +55,17 @@ File hasil: `Process/hasil_evaluasi_akhir.csv`, `Process/plot_prediksi_vs_aktual
 ## Tautan Dokumen
 
 - Proposal / naskah skripsi: [Buka dokumen](https://docs.google.com/document/d/1u2UC3kInnYeIFABBLra8046LLbIA-yZ0/edit?usp=sharing)
-- Folder Google Drive data: (isi URL folder SKRIPSI: Drive > Bagikan > Salin link)
-- Notebook Google Colab: (isi URL: Colab > Bagikan > Salin link)
+- Folder Google Drive data: ([](https://drive.google.com/drive/folders/1iSLNoD5180mJfY0TvH11byrfqdP22vq6?usp=sharing))
+- Notebook Google Colab: (- Notebook Google Colab: (https://github.com/Elldajaleha20/skripsi-prediksi-penjualan/tree/main/Notebook)
+| Notebook | Buka di Colab |
+|---|---|
+| 01_eksplorasi_data | [Buka](https://colab.research.google.com/github/Elldajaleha20/skripsi-prediksi-penjualan/blob/main/Notebook/01_eksplorasi_data.ipynb) |
+| 02_preprocessing | [Buka](https://colab.research.google.com/github/Elldajaleha20/skripsi-prediksi-penjualan/blob/main/Notebook/02_preprocessing.ipynb) |
+| 03_model_xgboost | [Buka](https://colab.research.google.com/github/Elldajaleha20/skripsi-prediksi-penjualan/blob/main/Notebook/03_model_xgboost.ipynb) |
+| 03b_model_fitur_promosi | [Buka](https://colab.research.google.com/github/Elldajaleha20/skripsi-prediksi-penjualan/blob/main/Notebook/03b_model_fitur_promosi.ipynb) |
+| 04_pembanding_sarimax | [Buka](https://colab.research.google.com/github/Elldajaleha20/skripsi-prediksi-penjualan/blob/main/Notebook/04_pembanding_sarimax.ipynb) |
+| 05_evaluasi | [Buka](https://colab.research.google.com/github/Elldajaleha20/skripsi-prediksi-penjualan/blob/main/Notebook/05_evaluasi.ipynb) |
+  
 - Jadwal bimbingan: (isi URL)
 
 ## Catatan Data
